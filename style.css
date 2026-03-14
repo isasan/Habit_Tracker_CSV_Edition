@@ -1,0 +1,58 @@
+:root {
+    --bs-primary: #4f46e5;
+}
+
+body {
+    background-color: #f3f4f6;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.habit-item {
+    transition: background-color 0.2s ease;
+    border-radius: 8px !important;
+    margin-bottom: 5px;
+    border: 1px solid transparent !important;
+}
+
+.habit-item:hover {
+    background-color: #f9fafb;
+    border-color: #e5e7eb !important;
+}
+
+.habit-completed span {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.btn-delete {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.habit-item:hover .btn-delete {
+    opacity: 1;
+}
+
+.form-check-input:checked {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.table thead th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.table td { vertical-align: middle; }
+
+/* Resaltado para fines de semana */
+.weekend-row td {
+    background-color: #fff3cd !important;
+}
